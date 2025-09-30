@@ -1,0 +1,17 @@
+[project]
+name = "ag2"
+version = "0.1.0"
+description = "Gradio chatbot with Gemini + Pushover"
+authors = [{ name = "Shubham Patil" }]
+requires-python = ">=3.10"
+
+dependencies = [
+    "openai",
+    "python-dotenv",
+    "requests",
+    "pypdf",
+    "gradio"
+]
+
+[tool.uv.scripts]
+start = "python main.py"
